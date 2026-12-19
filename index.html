@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy · ApplyWise – Job Filters</title>
+  <meta name="description" content="Learn what ApplyWise reads on Handshake and LinkedIn, what it saves in Chrome, and how to delete your settings.">
+  <style>
+    :root {
+      --green: #176347;
+      --ink: #182b23;
+      --muted: #52645a;
+      --rule: #dce4df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    header { border-bottom: 1px solid var(--rule); }
+    .wrap { width: min(100% - 40px, 980px); margin-inline: auto; }
+    header .wrap, footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      column-gap: 1rem;
+      padding-block: 18px;
+      color: var(--muted);
+      font-size: .875rem;
+    }
+    .brand { color: var(--green); font-size: 1.375rem; font-weight: 700; letter-spacing: -.04em; }
+    main { display: grid; grid-template-columns: 210px minmax(0, 680px); gap: 7%; padding-block: 56px; }
+    nav { position: sticky; top: 2rem; align-self: start; padding-top: 6px; font-size: .925rem; }
+    nav strong { display: block; margin-bottom: 12px; }
+    nav a { display: block; padding: 5px 0; color: var(--muted); text-decoration: none; }
+    a { color: var(--green); text-underline-offset: .2em; }
+    a:hover { color: #0a432e; text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+    h1, h2 { line-height: 1.2; text-wrap: balance; margin: 0; }
+    h1 { font-size: clamp(2.25rem, 5vw, 3.125rem); letter-spacing: -.045em; }
+    h2 { font-size: 1.375rem; letter-spacing: -.025em; }
+    .date { margin: 10px 0 0; color: var(--muted); font-size: .875rem; }
+    .intro { font-size: 1.15rem; line-height: 1.55; margin: 24px 0 0; color: var(--green); }
+    section { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--rule); scroll-margin-top: 20px; }
+    p, ul { margin: 14px 0 0; }
+    ul { padding-left: 1.25em; }
+    li { padding-left: .25em; }
+    li + li { margin-top: 10px; }
+    li::marker { color: var(--green); }
+    code { font-size: .92em; overflow-wrap: anywhere; }
+    footer { border-top: 1px solid var(--rule); }
+    @media (max-width: 800px) {
+      .wrap { max-width: 680px; }
+      main { display: block; padding-block: 36px; }
+      nav { display: none; }
+    }
+    @media print {
+      main { display: block; padding-block: 12px; }
+      nav, footer { display: none; }
+      section { break-inside: avoid; margin-top: 14px; padding-top: 14px; }
+      body { font-size: 10pt; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <span class="brand">ApplyWise</span>
+      <span>Job Filters for Chrome</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav aria-label="Policy sections">
+      <strong>On this page</strong>
+      <a href="#access">What ApplyWise reads</a>
+      <a href="#storage">What stays in Chrome</a>
+      <a href="#controls">Your controls</a>
+      <a href="#sharing">Data sharing</a>
+      <a href="#website">This website</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated <time datetime="2026-12-19">December 19, 2026</time></p>
+      <p class="intro">ApplyWise filters jobs in your browser. It saves your settings locally and never uploads your searches or job listings.</p>
+
+      <section id="access">
+        <h2>What ApplyWise reads</h2>
+        <p>ApplyWise runs on Handshake (<code>joinhandshake.com</code> and its subdomains) and LinkedIn (<code>www.linkedin.com</code>) so it can detect when you open a job search, including when you navigate without reloading the page. All filters are off by default.</p>
+        <ul>
+          <li><strong>Handshake.</strong> The extension checks the label on each job card to show only jobs marked <strong>New</strong> when you turn on that filter.</li>
+          <li><strong>LinkedIn.</strong> It reads job titles, company names and status labels such as <strong>Viewed</strong> and <strong>Applied</strong> to filter the list. It uses job IDs, page numbers and search URL parameters to identify new results and match the open job to its company.</li>
+        </ul>
+        <p>ApplyWise hides jobs according to your filters and can add a <strong>Block</strong> button to the page. These changes are visible to scripts on the site. They do not change your account’s job preferences.</p>
+      </section>
+
+      <section id="storage">
+        <h2>What stays in Chrome</h2>
+        <p>ApplyWise saves your filter switches, title keywords and blocked company names in your Chrome profile using <code>chrome.storage.local</code>. Chrome keeps these settings until you edit them, clear them or remove ApplyWise. ApplyWise does not sync them across devices.</p>
+        <p>While you browse LinkedIn, the extension temporarily remembers which jobs to hide on the current results page. This keeps a job from disappearing just because you opened it. ApplyWise resets these decisions for a new results page and does not save a browsing history.</p>
+      </section>
+
+      <section id="controls">
+        <h2>Your controls</h2>
+        <p>Open ApplyWise from the Chrome toolbar to manage your settings. Turning off a filter pauses it and keeps its saved entries.</p>
+        <ul>
+          <li>To delete all title keywords, clear the text box and select <strong>Save keywords</strong>.</li>
+          <li>To unblock a company, select <strong>×</strong> next to its name.</li>
+          <li>To clear all saved settings, remove ApplyWise from Chrome.</li>
+        </ul>
+      </section>
+
+      <section id="sharing">
+        <h2>Data sharing</h2>
+        <p>The extension sends no job data or settings to the developer or any third party. It has no analytics or advertising tools. The developer does not sell user data or use it for advertising.</p>
+        <p>ApplyWise uses data only to provide the job filters you choose. Its use of information from Google APIs complies with the Chrome Web Store User Data Policy, including the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>.</p>
+      </section>
+
+      <section id="website">
+        <h2>This website</h2>
+        <p>When you view this policy on GitHub Pages, GitHub logs your IP address for security. This page does not access your extension settings. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>For privacy questions, use the developer contact email on the Chrome Web Store listing for <strong>ApplyWise – Job Filters</strong>.</p>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>ApplyWise – Job Filters</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
